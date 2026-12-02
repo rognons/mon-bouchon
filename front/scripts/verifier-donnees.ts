@@ -41,6 +41,19 @@ function horairesLisibles(horaires: unknown): string {
     .join(' ; ');
 }
 
+// Sites qui refusent toujours les robots (403) alors que le lien marche très
+// bien pour un humain (vérifié à la main le 2 décembre 2026). Pour eux, un
+// refus n'est pas signalé ; une page introuvable (404) l'est toujours.
+const SITES_QUI_BLOQUENT_LES_ROBOTS = ['widget.thefork.com', 'module.lafourchette.com'];
+
+function bloqueLesRobots(url: string): boolean {
+  try {
+    return SITES_QUI_BLOQUENT_LES_ROBOTS.includes(new URL(url).hostname);
+  } catch {
+    return false;
+  }
+}
+
 // Résultat de l'ouverture d'un lien : null si tout va bien.
 async function problemeDeLien(url: string): Promise<string | null> {
   try {
@@ -58,6 +71,7 @@ async function problemeDeLien(url: string): Promise<string | null> {
     if (reponse.status === 404 || reponse.status === 410) return `page introuvable (${reponse.status})`;
     // 401, 403, 429… : souvent une protection contre les robots, pas un lien cassé.
     if (reponse.status >= 500) return `le site répond en erreur (${reponse.status}), à revoir`;
+    if ([401, 403, 429].includes(reponse.status) && bloqueLesRobots(url)) return null;
     if (reponse.status >= 400) return `le site refuse la visite automatique (${reponse.status}), à vérifier à la main`;
     return null;
   } catch (erreur) {
