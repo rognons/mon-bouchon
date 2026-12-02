@@ -1417,6 +1417,26 @@
     ],
     "openingHours": [
       {
+        "day": 0,
+        "open": "1200",
+        "close": "1430"
+      },
+      {
+        "day": 0,
+        "open": "1930",
+        "close": "2130"
+      },
+      {
+        "day": 1,
+        "open": "1200",
+        "close": "1400"
+      },
+      {
+        "day": 1,
+        "open": "1930",
+        "close": "2130"
+      },
+      {
         "day": 2,
         "open": "1200",
         "close": "1400"
@@ -2810,7 +2830,7 @@
       {
         "day": 4,
         "open": "1200",
-        "close": "1430"
+        "close": "1400"
       },
       {
         "day": 4,
@@ -3174,7 +3194,7 @@
     "rating": 4.5,
     "postalCode": "69001",
     "commune": "lyon",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chez%20Paul%2C%2011%20Rue%20Major%20Martin%2C%2069001%20Lyon",
+    "mapsUrl": "https://maps.google.com/?cid=3142483984209240723",
     "address": "11 Rue Major Martin, 69001 Lyon"
   },
   {
@@ -3261,7 +3281,7 @@
     "rating": 4.7,
     "postalCode": "69002",
     "commune": "lyon",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bouchon%20Tupin%2C%2030%20Rue%20Tupin%2C%2069002%20Lyon",
+    "mapsUrl": "https://maps.google.com/?cid=925268027415040726",
     "address": "30 Rue Tupin, 69002 Lyon"
   },
   {
@@ -3305,13 +3325,18 @@
       },
       {
         "day": 2,
-        "open": "1900",
-        "close": "2130"
+        "open": "1200",
+        "close": "1330"
       },
       {
         "day": 2,
+        "open": "1900",
+        "close": "2130"
+      },
+      {
+        "day": 3,
         "open": "1200",
-        "close": "1300"
+        "close": "1330"
       },
       {
         "day": 3,
@@ -3319,9 +3344,9 @@
         "close": "2130"
       },
       {
-        "day": 3,
+        "day": 4,
         "open": "1200",
-        "close": "1300"
+        "close": "1330"
       },
       {
         "day": 4,
@@ -3329,9 +3354,9 @@
         "close": "2130"
       },
       {
-        "day": 4,
+        "day": 5,
         "open": "1200",
-        "close": "1300"
+        "close": "1330"
       },
       {
         "day": 5,
@@ -3339,26 +3364,21 @@
         "close": "2130"
       },
       {
-        "day": 5,
-        "open": "1200",
-        "close": "1300"
-      },
-      {
         "day": 6,
         "open": "1200",
-        "close": "1400"
+        "close": "1330"
       },
       {
         "day": 6,
         "open": "1900",
-        "close": "2200"
+        "close": "2230"
       }
     ],
     "exceptionalOpeningHours": null,
-    "rating": 4.5,
+    "rating": 4.6,
     "postalCode": "69005",
     "commune": "lyon",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Comptoir%20Chabert%2C%2014%20Quai%20Romain%20Rolland%2C%2069005%20Lyon",
-    "address": "14 Quai Romain Rolland, 69005 Lyon"
+    "mapsUrl": "https://maps.google.com/?cid=16338949352748327915",
+    "address": "13 / 14 Quai Romain Rolland, 69005 Lyon"
   }
 ]
