@@ -65,7 +65,7 @@ jobs:
           npm run test
 
       - name: Proposer la mise à jour du site
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@v8
         with:
           branch: verification-mensuelle
           base: ${{ github.ref_name }}
